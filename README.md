@@ -1,0 +1,2 @@
+# islam pahala
+A [project](https://livecodes.io/?x=https://github.com/turrtubersturrtub2312/islam-pahala/tree/gh-pages/src) created by [turrtubersturrtub2312](https://github.com/turrtubersturrtub2312) on [LiveCodes](https://livecodes.io).
