@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #e3f2fd;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    user-select: none;
+}
+
+#game-container {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to bottom, #4facfe 0%, #00f2fe 100%);
+    position: relative;
+    overflow: hidden;
+    transition: background 3s ease-in-out;
+}
+
+/* Mod Waktu Solat (Langit Senja) */
+.waktu-solat {
+    background: linear-gradient(to bottom, #ff7e5f 0%, #feb47b 100%) !important;
+}
+
+#score-board {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 12px 25px;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+#player {
+    width: 75px;
+    height: 75px;
+    background-color: #2e7d32;
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: left 0.1s ease-out, transform 0.1s;
+    z-index: 5;
+}
+
+#player::after {
+    content: '👤';
+}
+
+.item {
+    width: 55px;
+    height: 55px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+/* Efek bercahaya untuk item waktu slow-mo */
+.glow {
+    box-shadow: 0 0 20px 8px rgba(255, 255, 255, 0.8) !important;
+    transform: scale(1.2);
+}
+
+#msg-overlay {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+    pointer-events: none;
+    z-index: 20;
+    display: none;
+}
